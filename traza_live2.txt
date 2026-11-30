@@ -88,8 +88,8 @@ spin: trail ends after 636 steps
 		cash = 1
 		req = 0
 		pay = 0
-636:	proc  2 (client:1) p1_spin.pml:28 (state 15)
-636:	proc  1 (client:1) p1_spin.pml:16 (state 24)
-636:	proc  0 (client:1) p1_spin.pml:16 (state 24)
+636:	proc  2 (client:1) p1_spin.pml:26 (state 15)
+636:	proc  1 (client:1) p1_spin.pml:15 (state 24)
+636:	proc  0 (client:1) p1_spin.pml:15 (state 24)
 636:	proc  - (live2:1) _spin_nvr.tmp:47 (state 10)
 3 processes created
