@@ -1,3 +1,6 @@
+//Iván Mallou López
+//Manuel Cordeiro Martinez
+
 #define N 3
 #ifndef CAP
 #define CAP 10
